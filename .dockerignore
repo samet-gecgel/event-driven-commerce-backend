@@ -1,0 +1,47 @@
+# Dependencies
+node_modules
+npm-debug.log
+
+# Build output
+dist
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Documentation
+*.md
+!README.md
+
+# Tests
+tests
+coverage
+.nyc_output
+**/*.test.ts
+**/*.spec.ts
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Misc
+logs
+*.log
+tmp
+temp
